@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Not $12.99</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="main-layout">
+        <div class="screen-time-section">
+            <h2 class="screen-time-title">Today</h2>
+            <div class="total-time" id="totalTime">0h 0m</div>
+            <div class="sites-list" id="sitesList">
+                <!-- Sites will be populated by script -->
+            </div>
+        </div>
+        
+        <div class="container">
+            <div class="widget">
+                <div class="info-section">
+                    <h1 class="year" id="year">2026</h1>
+                    <p class="day" id="day">Day 18</p>
+                    <p class="days-left" id="daysLeft">348 left</p>
+                    <p class="percentage" id="percentage">4%</p>
+                </div>
+                <div class="dots-grid" id="dotsGrid"></div>
+            </div>
+            
+            <div class="shortcuts">
+                <div class="shortcuts-row">
+                    <a href="https://gmail.com" class="shortcut-link" target="_blank">Gmail</a>
+                    <a href="https://chatgpt.com" class="shortcut-link" target="_blank">ChatGPT</a>
+                    <a href="https://claude.ai" class="shortcut-link" target="_blank">Claude</a>
+                    <a href="https://scrimba.com/learn-react-c0e" class="shortcut-link" target="_blank">Scrimba</a>
+                    <a href="https://takeuforward.org/dsa/strivers-a2z-sheet-learn-dsa-a-to-z" class="shortcut-link" target="_blank">Striver</a>
+                </div>
+                <br>
+                <div class="shortcuts-row">
+                    <a href="https://reddit.com" class="shortcut-link" target="_blank">Reddit</a>
+                    <a href="https://youtube.com" class="shortcut-link" target="_blank">YouTube</a>
+                    <a href="https://chillflicks.net/" class="shortcut-link" target="_blank">ChillFlicks</a>
+                </div>
+                <br>
+                <div class="shortcuts-row">
+                    <a href="http://localhost:5173/" class="shortcut-link" target="_blank">localhost:5173</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="leetcode-tracker">
+            <h2 class="tracker-title">LeetCode</h2>
+            <button class="tracker-count clickable" id="leetcodeCount" aria-label="Increment count">0</button>
+            <div class="tracker-log" id="leetcodeLog">
+                <!-- Timestamps will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
